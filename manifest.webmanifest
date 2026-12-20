@@ -1,0 +1,10 @@
+{
+  "name": "GurMitra 3.0 - Mukund Organic Gul Karkhana",
+  "short_name": "GurMitra",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f5ed",
+  "theme_color": "#24543b",
+  "icons": [],
+  "description": "Offline-first shared jaggery factory management"
+}
