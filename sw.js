@@ -1,5 +1,5 @@
-const CACHE='gurmitra-v3-cloud';
-const ASSETS=['./','./index.html','./manifest.webmanifest','./Mukund_Organic_New_Logo.jpg'];
+const CACHE='gurmitra-v3-1-pwa';
+const ASSETS=['./','./index.html','./manifest.webmanifest','./Mukund_Organic_New_Logo.jpg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener('fetch',e=>{
  if(e.request.method!=='GET')return;

@@ -1,10 +1,31 @@
 {
   "name": "GurMitra 3.0 - Mukund Organic Gul Karkhana",
   "short_name": "GurMitra",
-  "start_url": "./index.html",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#f7f5ed",
   "theme_color": "#24543b",
-  "icons": [],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
   "description": "Offline-first shared jaggery factory management"
 }
